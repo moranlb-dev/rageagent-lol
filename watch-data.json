@@ -1,17 +1,39 @@
 {
-  "checkedAt": "2026-12-06T19:20:34.048Z",
+  "checkedAt": "2026-12-06T19:25:17.016Z",
   "feedsChecked": [
     "N12",
     "ynet",
     "ישראל היום"
   ],
-  "confirmed": null,
+  "confirmed": {
+    "at": "2026-12-06T19:25:17.016Z",
+    "sources": [
+      {
+        "source": "Axios",
+        "title": "Israel's Eisenkot announces he's formed a government, vote expected this week",
+        "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+        "date": "2026-12-06T19:13:40Z"
+      },
+      {
+        "source": "dpa / WELT",
+        "title": "Eisenkot will Israel mit Minderheitsregierung führen",
+        "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b15b4d674f0c32b51819ed6/eisenkot-will-israel-mit-minderheitsregierung-fuehren.html",
+        "date": "2026-12-06T19:17:42Z"
+      }
+    ]
+  },
   "articles": [
     {
       "source": "Axios",
-      "title": "ברק רביד ב־Axios מדווח: איזנקוט הכריז שהרכיב ממשלה; טרם נמצא אישור נוסף",
+      "title": "Israel's Eisenkot announces he's formed a government, vote expected this week",
       "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
       "date": "2026-12-06T19:13:40Z"
+    },
+    {
+      "source": "dpa / WELT",
+      "title": "Eisenkot will Israel mit Minderheitsregierung führen",
+      "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b15b4d674f0c32b51819ed6/eisenkot-will-israel-mit-minderheitsregierung-fuehren.html",
+      "date": "2026-12-06T19:17:42Z"
     },
     {
       "source": "ישראל היום",

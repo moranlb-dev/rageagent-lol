@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T18:35:30.403025+00:00",
+  "checkedAt": "2026-12-06T19:20:34.048Z",
   "feedsChecked": [
     "N12",
     "ynet",
@@ -7,6 +7,12 @@
   ],
   "confirmed": null,
   "articles": [
+    {
+      "source": "Axios",
+      "title": "ברק רביד ב־Axios מדווח: איזנקוט הכריז שהרכיב ממשלה; טרם נמצא אישור נוסף",
+      "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+      "date": "2026-12-06T19:13:40Z"
+    },
     {
       "source": "ישראל היום",
       "title": "ההכרעה ביהדות התורה מתעכבת: אין החלטה הערב - והפערים עדיין קיימים",
